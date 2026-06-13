@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shashika Rathnayaka | Web & Mobile Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav>
+        <a href="#" class="logo">SR<span>.</span></a>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-tag">Available for work</div>
+            <h1>
+                <span class="name-line">Shashika Rathnayaka</span>
+                <span class="accent-line">Web & Mobile Developer</span>
+            </h1>
+            <p class="hero-desc">
+                I build fast, clean, and user-friendly web and mobile applications from backend APIs to polished
+                frontends. Based in Sri Lanka 🇱🇰
+            </p>
+            <div class="hero-actions">
+                <a href="#projects" class="btn-primary">View My Work →</a>
+                <a href="#contact" class="btn-outline">Get in Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <div class="about-grid">
+            <div class="about-text">
+                <p class="section-label">About Me</p>
+                <h2>Building with purpose,<br>shipping with care.</h2>
+                <p>I'm a passionate <strong>Web & Mobile Developer</strong> from Sri Lanka with hands-on experience
+                    building full-stack applications from scratch — databases, APIs, admin dashboards, and mobile apps.
+                </p>
+                <p>I enjoy solving real problems through clean code and thoughtful design. My recent project,
+                    <strong>Explore Sri Lanka</strong>, is a full tourism web platform built with PHP, MySQL, and
+                    vanilla JS.
+                </p>
+                <a href="#contact" class="btn-primary" style="margin-top:1rem; display:inline-flex;">Let's work together
+                    →</a>
+            </div>
+            <div class="about-stats">
+                <div class="stat-card">
+                    <div class="stat-num">2+</div>
+                    <div class="stat-label">Years of experience</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num">10+</div>
+                    <div class="stat-label">Skills & technologies</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num">5+</div>
+                    <div class="stat-label">Projects completed</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num">iOS<br>&amp; Android</div>
+                    <div class="stat-label">Mobile platforms</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <p class="section-label">Skills</p>
+        <h2>Technologies I work with</h2>
+        <p class="section-sub">From frontend to backend, web to mobile — I work across the full stack.</p>
+        <div class="skills-grid">
+            <div class="skill-pill"><span class="skill-icon">🌐</span>HTML & CSS</div>
+            <div class="skill-pill"><span class="skill-icon">⚡</span>JavaScript</div>
+            <div class="skill-pill"><span class="skill-icon">⚛️</span>React</div>
+            <div class="skill-pill"><span class="skill-icon">🔷</span>.NET</div>
+            <div class="skill-pill"><span class="skill-icon">🐘</span>PHP</div>
+            <div class="skill-pill"><span class="skill-icon">🐬</span>MySQL</div>
+            <div class="skill-pill"><span class="skill-icon">🔥</span>Firebase</div>
+            <div class="skill-pill"><span class="skill-icon">📱</span>Dart / Flutter</div>
+            <div class="skill-pill"><span class="skill-icon">🔌</span>REST APIs</div>
+            <div class="skill-pill"><span class="skill-icon">🤖</span>Android</div>
+            <div class="skill-pill"><span class="skill-icon">🍎</span>iOS</div>
+            <div class="skill-pill"><span class="skill-icon">🐙</span>Git & GitHub</div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <p class="section-label">Projects</p>
+        <h2>Things I've built</h2>
+        <p class="section-sub">Real-world projects pulled live from my GitHub.</p>
+        <div class="projects-grid" id="projects-grid">
+            <div class="projects-loading">
+                <div class="spinner"></div>
+                <span>Loading projects from GitHub...</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" style="background: var(--surface);">
+        <div class="contact-wrapper">
+            <p class="section-label">Contact</p>
+            <h2>Let's build something together</h2>
+            <p class="section-sub">Have a project in mind or just want to say hi? I'm always open to new opportunities.
+            </p>
+            <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Your Name</label>
+                        <input type="text" name="name" placeholder="John Doe" required />
+                    </div>
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" name="email" placeholder="john@example.com" required />
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Subject</label>
+                    <input type="text" name="subject" placeholder="Project idea, collaboration..." />
+                </div>
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea name="message" placeholder="Tell me about your project..." required></textarea>
+                </div>
+                <input type="hidden" name="_replyto" value="shashikarathnayaka739@gmail.com" />
+                <button type="submit" class="btn-submit">Send Message →</button>
+                <p class="form-note">Or email me directly at <a href="mailto:shashikarathnayaka739@gmail.com"
+                        style="color:var(--accent2)">shashikarathnayaka739@gmail.com</a></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Shashika Rathnayaka. Built with ❤️ in Sri Lanka.</p>
+        <div class="social-links">
+            <a href="https://github.com/Shashikarathnayaka" target="_blank">GitHub</a>
+            <a href="mailto:shashikarathnayaka739@gmail.com">Email</a>
+        </div>
+    </footer>
+
+    <script>
+        const GITHUB_USERNAME = 'Shashikarathnayaka';
+
+        // Language color map
+        const langColors = {
+            'JavaScript': '#f1e05a', 'TypeScript': '#3178c6', 'HTML': '#e34c26',
+            'CSS': '#563d7c', 'PHP': '#4F5D95', 'Python': '#3572A5',
+            'Dart': '#00B4AB', 'C#': '#178600', 'Java': '#b07219',
+            'Kotlin': '#A97BFF', 'Swift': '#F05138', 'Vue': '#41b883',
+            'Shell': '#89e051', 'Ruby': '#701516',
+        };
+
+        // Featured project names (shown first with special badge)
+        const FEATURED = ['project', 'explore', 'ceylon'];
+
+        function isFeatured(name) {
+            return FEATURED.some(k => name.toLowerCase().includes(k));
+        }
+
+        function timeAgo(dateStr) {
+            const diff = (Date.now() - new Date(dateStr)) / 1000;
+            if (diff < 60) return 'just now';
+            if (diff < 3600) return `${Math.floor(diff / 60)}m ago`;
+            if (diff < 86400) return `${Math.floor(diff / 3600)}h ago`;
+            if (diff < 2592000) return `${Math.floor(diff / 86400)}d ago`;
+            if (diff < 31536000) return `${Math.floor(diff / 2592000)}mo ago`;
+            return `${Math.floor(diff / 31536000)}y ago`;
+        }
+
+        function renderCard(repo) {
+            const featured = isFeatured(repo.name);
+            const langColor = langColors[repo.language] || '#6b6b80';
+            const desc = repo.description || 'No description provided.';
+            const topics = repo.topics?.slice(0, 4) || [];
+
+            return `
+      <a class="project-card" href="${repo.html_url}" target="_blank" rel="noopener">
+        ${featured ? '<span class="project-tag">⭐ Featured</span>' : '<span class="project-tag">Project</span>'}
+        <h3>${repo.name.replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase())}</h3>
+        <p>${desc}</p>
+        ${topics.length ? `<div class="project-tech">${topics.map(t => `<span class="tech-badge">${t}</span>`).join('')}</div>` : ''}
+        <div class="project-card-footer">
+          <div class="repo-stars">
+            ${repo.language ? `<span style="width:9px;height:9px;border-radius:50%;background:${langColor};display:inline-block;"></span> ${repo.language}` : ''}
+            ${repo.stargazers_count > 0 ? `&nbsp;⭐ ${repo.stargazers_count}` : ''}
+          </div>
+          <span class="project-updated">Updated ${timeAgo(repo.updated_at)}</span>
+        </div>
+      </a>`;
+        }
+
+        async function loadRepos() {
+            const grid = document.getElementById('projects-grid');
+            try {
+                const res = await fetch(`https://api.github.com/users/${GITHUB_USERNAME}/repos?sort=updated&per_page=12&type=public`);
+                if (!res.ok) throw new Error('GitHub API error');
+                const repos = await res.json();
+
+                // Sort: featured first, then by updated
+                repos.sort((a, b) => {
+                    const af = isFeatured(a.name) ? 1 : 0;
+                    const bf = isFeatured(b.name) ? 1 : 0;
+                    if (bf !== af) return bf - af;
+                    return new Date(b.updated_at) - new Date(a.updated_at);
+                });
+
+                // Filter out forked repos (optional - remove if you want forks too)
+                const ownRepos = repos.filter(r => !r.fork);
+
+                if (ownRepos.length === 0) {
+                    grid.innerHTML = `<div class="projects-loading"><p>No public repositories found.</p></div>`;
+                    return;
+                }
+
+                grid.innerHTML = ownRepos.map(renderCard).join('');
+            } catch (err) {
+                grid.innerHTML = `
+        <div class="projects-loading">
+          <p>Could not load projects. <a href="https://github.com/${GITHUB_USERNAME}" target="_blank" style="color:var(--accent2)">View on GitHub →</a></p>
+        </div>`;
+            }
+        }
+
+        loadRepos();
+    </script>
+</body>
+
+</html>
